@@ -72,6 +72,17 @@ SeamReel הוא שירות אונליין שהופך תמונות של הלקו�
 | אנליטיקס | Google Analytics, Microsoft Clarity, Meta Pixel (רק בהסכמה לעוגיות, רק בעמודים ציבוריים) |
 | צבע מותג | `theme-color: #173f35` (ירוק כהה) |
 
+## שיווק ומדידה
+- **מזהים** (מתוך קוד האתר): GA4 `G-P3RQ6WRGMV`, Meta Pixel `4859021711022248`, Clarity `zegtkirjem`.
+- **Meta Ads**: Business ID `1606461317832413`, Ad Account `act=2323135104954555`. ה-MCP הרשמי (`https://mcp.facebook.com/ads`) נכשל בחיבור כ-custom connector (שגיאת רישום OAuth) — בינתיים עובדים עם ייצוא Excel/CSV מ-Ads Manager.
+- **מה נמדד באתר** (נכון ל-2026-12-06):
+  - נטענים רק אחרי הסכמה לעוגיות (`ptv_consent`).
+  - `page_view` נשלח ידנית בכל ניווט, **חוץ מ-** `/studio`, `/admin`, `/p`, `/api`, `/cancel` — שם אין מדידה בכלל.
+  - Clarity לא רץ גם ב-`/signup`, `/login`, `/start`, `/create`, `/contact`, `/welcome`.
+  - האירוע המותאם היחיד: `sign_up` (GA) = `CompleteRegistration` (Meta Pixel).
+  - **אין** אירועים לשלבי היצירה (העלאת תמונות, תצוגה מקדימה, תשלום) — את המשפך הזה אפשר לראות רק ממסד הנתונים של האתר.
+- קמפיין ראשון: 1–6.12.2026, ₪154.87, תפוצה 4,339, חשיפות 5,353.
+
 ## מפת האתר
 - ראשי: `/`, `/en`, `/examples`, `/pricing`, `/faq`, `/guides`, `/about`, `/contact`, `/start` (התחלה/רשימת המתנה), `/studio` (אזור אישי)
 - עמודי נחיתה לפי אירוע: `/bar-mitzvah-video`, `/birthday-video`, `/anniversary-video`, `/gift-video`, `/wedding-video`, `/proposal-video`, `/trip-video`, `/farewell-video`, `/enlistment-video`, `/photo-slideshow`
